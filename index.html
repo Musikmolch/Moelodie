@@ -509,7 +509,7 @@ const TS=[
  {tab:'play',sel:'#dt>summary',txt:'<b>Fast geschafft!</b><br>In „Optionen“ sind noch ein paar wichtige Funktionen versteckt. Klicke drauf.',on:'#dt>summary',pre:()=>{$('#dt').open=false}},
  {tab:'play',els:()=>[$('#irow'),$('#vwrap')],scroll:1,txt:'Hier schaltest du um: Ohne Haken hörst du dein Instrument und die Begleitung. Mit Haken hörst du nur die Begleitung und spielst mit Playback.'},
  {tab:'play',els:()=>[$('#lp').closest('.row')],scroll:1,txt:'<b>Loop</b><br>Hier wiederholst du einen Abschnitt immer wieder. Stelle ein, von welchem bis zu welchem Takt – ideal für schwierige Stellen.'},
- {tab:'play',els:()=>[$('#hand').closest('label')],scroll:1,free:1,txt:'Bist du Rechts- oder Linkshänder? Stelle es hier direkt ein (Schalter links = Rechtshänder, rechts = Linkshänder). Dann tippe auf „Weiter“.'},
+ {tab:'play',els:()=>[$('#hand').closest('label')],scroll:1,free:1,txt:'Bist du Rechts- oder Linkshänder? Stelle es hier direkt ein.'}, 
  {tab:'play',sel:'#valves [data-v="3"]',txt:'Die Optionen sind erklärt – zurück auf der Übenseite.<br>Hier platzierst du deine Finger wie am Instrument. Auf die <b>3</b> kommt der <b>Zeigefinger</b>. Tippe sie an.',on:'#valves [data-v="3"]',ev:'pointerdown',pre:()=>{$('#dt').open=false}},
  {tab:'play',sel:'#valves [data-v="2"]',txt:'Auf die <b>2</b> kommt der <b>Mittelfinger</b>. Tippe sie an.',on:'#valves [data-v="2"]',ev:'pointerdown'},
  {tab:'play',sel:'#valves [data-v="1"]',txt:'Auf die <b>1</b> kommt der <b>Ringfinger</b>. Tippe sie an.',on:'#valves [data-v="1"]',ev:'pointerdown'},

@@ -6,10 +6,10 @@
     {"von":114, "bis":120, "text":"nur Bariton"},
     {"von":146, "bis":153, "text":"nur Bariton"},
     {"von":25, "bis":32, "text": "Bariton Solo"},
-    {"von":41, "bis":42, "text": "nur Akkord"},
+    {"von":41, "bis":42, "text": "nur Akkord"}]},
   {"title":"Auf Gute Freunde (unfertig)", "file":"auf gute freunde.mxl", "bpm":140},
   {"title":"Tage Wie Diese (unfertig)", "file":"tage wie diese.mxl", "bpm":120}
   
-  ]}
+  
 ]
 
